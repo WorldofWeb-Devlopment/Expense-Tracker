@@ -1,0 +1,160 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.section {
+  font-family: sans-serif;
+  background: linear-gradient(160deg, #449667, #9bccaf);
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background: white;
+  width: 900px;
+  text-align: center;
+  color: black;
+  border-radius: 10px;
+}
+.container-content {
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.details {
+  background-image: linear-gradient(103deg, #a4d1b2, #769c46);
+  padding: 20px 20px;
+  width: 100%;
+  border-radius: 10px;
+}
+.head-1 {
+  font-size: 1.1rem;
+  text-transform: capitalize;
+  font-weight: 500;
+  margin-top: 10px;
+}
+#main-balance {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.expense-income {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 20px;
+}
+.income-container,
+.expense-container {
+  background-color: white;
+  width: 50%;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  margin-top: 10px;
+  margin-right: 10px;
+}
+.income-text,
+.expense-text {
+  font-size: 1.1rem;
+  text-transform: capitalize;
+}
+#income,
+#expense {
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+.transaction-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  background-color: white;
+  width: 100%;
+}
+.add-transaction {
+  background-color: #f4f6fa;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  padding: 20px 30px;
+  border-radius: 10px;
+}
+.expense-text {
+  color: red;
+}
+#expense {
+  color: red;
+}
+.transaction-show p {
+  font-size: 1.1rem;
+  text-transform: capitalize;
+}
+.desc-label,
+.amount-label {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 3px;
+  margin-top: 10px;
+  width: 100%;
+  text-transform: capitalize;
+  font-size: 0.8rem;
+  
+}
+input[type="text"],
+input[type="number"] {
+  padding: 10px;
+  width: inherit;
+  outline: none;
+  border-radius: 5px;
+  border: 0.5px solid rgba(128, 128, 128, 0.26);
+  opacity: 0.8;
+}
+.use{
+    font-size: 12px;
+    margin-top: 5px;
+    opacity: 0.5;
+}
+#add-btn{
+    background-color: #449e6c;
+    margin-top: 10px;
+    width: 100%;
+    border: none;
+    color: white;
+    padding: 10px;
+    transition:  all 0.5s;
+    cursor: pointer;
+}
+#add-btn:hover{
+    background-color: rgb(135, 196, 61)
+}
+.transaction-show{
+    width: 50%;
+    margin-right: 10px;
+    text-align: start;
+}
+.transaction-history{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background-color: white;
+   padding: 10px;
+   border-radius: 5px;
+   margin-top: 10px;
+   color: #449e6c;
+   border: 0.5px solid rgba(128, 128, 128, 0.26);
+
+}
+#expense::before,
+#income::before,
+#main-balance::before{
+    content: "₹";
+}

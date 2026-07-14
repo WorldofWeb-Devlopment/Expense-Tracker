@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- <div class="container">
+    <label> Main balance</label>
+    <h1 id="My-Balance"></h1>
+    <label> income</label>
+    <h1 id="income"></h1>
+    <label> expense</label>
+    <h1 id="expense"></h1>
+    <input type="number" id="input"/>
+    <button id="btn">Add</button>
+  </div> -->
+
+    <div class="section">
+      <div class="container">
+        <div class="container-content">
+          <h1>Expense Tracker</h1>
+          <div class="details">
+            <p class="head-1">your Balance</p>
+            <p id="main-balance">00.00</p>
+            <div class="expense-income">
+              <div class="income-container">
+                <p class="income-text">Income</p>
+                <p id="income">00.00</p>
+              </div>
+              <div class="expense-container">
+                <p class="expense-text">Expense</p>
+                <p id="expense">00.00</p>
+              </div>
+            </div>
+          </div>
+          <div class="transaction-container">
+            <div class="transaction-show">
+              <p>Transaction</p>
+              
+            </div>
+            <div class="add-transaction">
+              <p>Add-Transaction</p>
+            
+              <div class="desc-label">
+                <label>Description</label>
+                <input
+                  type="text"
+                  id="description"
+                  placeholder="Enter Description"
+                />
+              </div>
+              <div class="amount-label">
+                <label>Amount</label>
+                <input
+                  type="number"
+                  id="input-amount"
+                  placeholder="Enter Amount"
+                />
+              </div>
+              <p class="use">Use (-) for Expenses</p>
+              <button id="add-btn">Add Transaction</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
